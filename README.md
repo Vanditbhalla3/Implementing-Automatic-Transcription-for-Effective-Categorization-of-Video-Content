@@ -1,0 +1,1 @@
+# Implementing-Automatic-Transcription-for-Effective-Categorization-of-Video-Content
